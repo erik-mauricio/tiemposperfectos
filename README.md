@@ -1,8 +1,8 @@
-# 📚 TiemposPerfectos
+# TiemposPerfectos
 
 **TiemposPerfectos** is an interactive web app designed to help users improve their Spanish reading and speaking skills. It combines educational content with AI-driven features such as reading comprehension questions, conjugation practice, and conversational prompts.
 
-## 🚀 Features
+## Features
 
 - ✅ Reading comprehension with multiple-choice questions
 - ✅ Verb conjugation exercises sorted by tense and difficulty
@@ -10,7 +10,7 @@
 - ✅ Difficulty-based learning paths (Easy, Medium, Hard)
 - 🚧 In-progress: Real-time speech recognition and AI voice interaction
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend:** React, Tailwind CSS  
 - **Backend:** Node.js, Express  
